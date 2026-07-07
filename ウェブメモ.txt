@@ -1,0 +1,119 @@
+
+〈contentのCSS〉
+
+
+.contentlist{
+  display: flex;
+  justify-content: space-around;
+}
+
+.elsecontent{
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+
+
+
+
+
+〈elsecontentのHTML〉
+
+<div class="allcontent">
+  <div class="elsecontent">
+    <img src="static_battery__f0kfhujfc9im_large_2x.jpg" width="450" height="450">
+    <h2>もう、手放せなくなる。</h2>
+    <p>テストテストテストテストテスト</p>
+
+  </div>
+
+  <div class="elsecontent">
+    <img src="hero_static__0ypiwymczpu6_large_2x.jpg" width="550" height="350">
+    <h3>すごく軽くて、すごくパワフル</h3>
+    <p>テストテストテストテストテスト</p>
+
+  </div>
+
+  <div class="elsecontent">
+    <img src="iPhone_12_Pro_Graphite_01.png" width="500" height="500">
+    <h4>ようこそ、Proの世界へ。</h4>
+    <p>テストテストテストテストテスト</p>
+
+  </div>
+
+  <div class="elsecontent">
+    <img src="MXQT2J_AV4.png" width="550" height="550">
+    <h5>作業に欠かせない。</h5>
+    <p>テストテストテストテストテスト</p>
+
+  </div>
+
+  <div lass="elsecontent">
+    <img src="ML833.png" width="400" height="400">
+    <h6>スポーツならこれ。</h6>
+  </div>
+
+
+</div>
+
+
+
+
+
+
+ティムのやつ
+
+
+<div class="zentai">
+
+ <div class="sidetobutton">
+  
+    <div class="sidebar">
+  
+     <p>Appleのサイトにいくよ</p>
+       <ul>
+        <li><a href="https://www.apple.com/jp/iphone/">iPhone</a></li>
+        <li><a href="https://www.apple.com/jp/watch/">Watch</a></li>
+        <li><a href="https://www.apple.com/jp/airpods/">Airpods</a></li>
+       </ul>
+    </div>
+
+   <div class="applebutton">
+     <a href="https://www.apple.com/jp/">散財しちゃう？</a>
+   </div>
+
+  </div>
+
+  <div class="position">
+   <div class="kirinukimae">
+     <img src="og4306_cook_001.jpg">
+     <p>ティム・クック</p>
+   </div>
+
+    <div class="timhead">
+     <a href="https://www.apple.com/jp/"><img src="tim head.png"></a>
+    </div>
+
+    <div class="timbody">
+     <a href="https://www.apple.com/jp/"><img src="tim body.png"></a>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

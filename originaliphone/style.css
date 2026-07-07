@@ -1,0 +1,533 @@
+html,body{
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  background: #fff url() 0 0 no-repeat;
+  background-size: cover;
+  padding-top: 19px;
+}
+
+h1{
+  text-align: center;
+  color: #1d1d1f;
+  font-size: 55px;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+h2{
+  font-size: 40px;
+  margin-bottom: 50px;
+  margin-left: 400px;
+  color: #1d1d1f;
+}
+
+h3{
+  font-size: 30px;
+  color: #1d1d1f;
+}
+
+h4{
+  font-size: 30px;
+  color: #1d1d1f;
+}
+
+h5{
+  font-size: 30px;
+  color: #1d1d1f;
+}
+
+
+
+/* フィルタリングのテキスト */
+h6{
+  font-size: 30px;
+}
+
+
+
+/* ヘッダー */
+h7{
+  font-size: 35px;
+  color: #f4f4f4;  
+}
+header{
+  width: 50rem;
+  margin: 0 auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #4e4e53;
+  padding-right: 5000px;
+  padding-left: 550px;
+  text-align: center;
+  padding-top: 8px;
+}
+.headerlist{
+  /* text-align: center;
+  padding: 10px;
+  margin: 0 auto; */
+  display: flex;
+  justify-content: center;  
+  padding-top: 15px;
+  padding-bottom: 5px;
+}
+.headercontent{
+  /* list-style: none;
+  display: inline-block;
+  margin: 0 20px; */
+  list-style-type: none;
+  background-color: #4e4e55;
+  color: #f4f4f4;
+  flex-grow: 0;
+  padding-left: 60px;
+  padding-right: 60px;
+  text-align: center;
+  font-family: Moon;
+}
+.headercontent + .headercontent{
+  border-left: 1px solid #000;
+}
+
+
+
+/* iPhonecontent */
+.iphonephotoall{
+  display: flex;
+  flex-direction: row;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+.iphonephotocontents{
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  height: auto;
+  margin: 40px;
+}
+.iphonephotocontents p{
+  margin-left: 60px;
+  font-size: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* フッター */
+footer{
+  width: 100%;
+  height: 100px;
+  background-color: #ffffff;
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+  color: #1d1d1f;
+  background-color: #4e4e53;
+  padding-top: 20px;
+}
+.footerlist{
+  display: flex;
+  justify-content: center;  
+  color: #1d1d1f;
+}
+.footercontent{
+  list-style-type: none;
+  background-color: #4e4e53;
+  color: #f4f4f4;
+  flex-grow: 0;
+  text-align: center;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-family: Moon;
+}
+.footercontent + .footercontent{
+  border-left: 1px solid #1d1d1f;
+}
+.Copyright{
+  color: #f4f4f4;
+  margin: 20px;
+}
+
+/* 下線部アニメーション */
+.title1p{
+  margin-left: 550px;
+  font-size: 17px;
+  font-weight: bold;
+}
+.title1{
+  margin-bottom: 100px;
+}
+.Text-Span {
+  position: relative;
+  z-index: 1;
+}
+.Text-Span:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0%;
+  height: 4px;
+  background: #4e4e55;
+  z-index: -1;
+  transition: all 1s;
+}
+.Text-Span.isActive:after {
+  width: 100%;
+}
+
+
+
+
+
+
+.topcontent{
+  font-family: normal;
+}
+.contentlist1{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 200px;
+
+}
+
+
+
+.elsecontentpencil{
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin:40px;
+}
+.elsecontentpencil:hover{
+  box-shadow: 6px 6px 0px #a8a8ada1;
+  transform: translate(-5px, -5px);
+}
+.elsecontentpencil img{
+  padding-top: 20px;
+  padding-bottom: 75px;
+}
+
+
+
+.elsecontentwatch{
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 50px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin:40px;
+}
+.elsecontentwatch:hover{
+  box-shadow: 6px 6px 0px #a8a8ada1;
+  transform: translate(-5px, -5px);
+}
+.elsecontentwatch img{
+  padding-bottom: 90px;
+}
+
+
+
+.elsecontentipad{
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;  
+  margin:40px;
+}
+.elsecontentipad:hover{
+  box-shadow: 6px 6px 0px #a8a8ada1;
+  transform: translate(-5px, -5px);
+}
+.elsecontentipad img{
+  padding-bottom: 63px;
+}
+
+
+
+
+/* 商品のフィルタリング */
+* {
+  margin: 0 auto;
+  padding: 0;
+}
+body {
+  max-width: 20000px;
+}
+.prettifydiv {
+  font-size: 13px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+body {
+  margin: 50px auto;
+  color: var(--black);
+}
+ 
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+ 
+input[type="radio"] {
+  position: absolute;
+  left: -9999px;
+}
+.filters {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.filters * {
+  display: inline-block;
+}
+.filters label {
+  text-align: center;
+  padding: 0.20rem 1rem;
+  margin-bottom: 0.25rem;
+  min-width: 50px;
+  line-height: normal;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #999;
+}
+.filters label:hover {
+  background: #a8a8ada1;
+  color: #fff;
+}
+li{
+  font-family: Moon;
+}
+.target{
+  border-radius: 20px;
+}
+.targets {
+  display: grid;
+  grid-gap: 1.5rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+.targets .target {
+  background: #fafafa;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.targets .target-title {
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+}
+.targets .target-title:hover {
+  text-decoration: underline;
+}
+.targets figcaption {
+  padding: 0.5rem;
+  font-size:0.90rem;
+  color: #1d1d1f;
+}
+.targets .target-categories {
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+}
+.targets .target-categories * {
+  display: inline-block;
+}
+.targets .target-categories li {
+  margin-bottom: 0.2rem;
+}
+.targets .target-categories a {
+  padding: 0.2rem 0.5rem;
+  transition: all 0.1s;
+  color: #a8a8ada1;
+}
+.targets .target-categories a:hover {
+  background: #a8a8ada1;
+  color: #fff;
+}
+/* フィルタリング  */
+[value="All"]:checked ~ .filters [for="All"],
+[value="cat-a"]:checked ~ .filters [for="cat-a"],
+[value="cat-b"]:checked ~ .filters [for="cat-b"], 
+[value="cat-c"]:checked ~ .filters [for="cat-c"], 
+[value="cat-d"]:checked ~ .filters [for="cat-d"],
+[value="cat-e"]:checked ~ .filters [for="cat-e"] {
+  background: #a8a8ada1;
+  color: #fff;
+}
+[value="All"]:checked ~ .targets [data-category] {
+  display: block;
+}
+[value="cat-a"]:checked ~ .targets .target:not([data-category~="cat-a"]), 
+[value="cat-b"]:checked ~ .targets .target:not([data-category~="cat-b"]), 
+[value="cat-c"]:checked ~ .targets .target:not([data-category~="cat-c"]),
+[value="cat-d"]:checked ~ .targets .target:not([data-category~="cat-d"]),
+[value="cat-e"]:checked ~ .targets .target:not([data-category~="cat-e"]) {
+  display: none;
+}
+/* フィルタリング画像の位置決めとサイズ↓ */
+figure img{
+  margin: 0 auto;
+}
+
+/* iPadのやつ */
+.target-titleiPad{
+  font-size: 1.2rem;
+  color: #999;
+  padding-top: 30px;
+}
+.target-titleiPad:hover{
+  text-decoration: underline;
+}
+/* Airpodsのやつ */
+.figureAirpods{
+  padding-top: 75px;
+}
+.target-titleAirpods{
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+  padding-top: 90px;
+}
+.target-titleAirpods:hover{
+  text-decoration: underline;
+}
+/* Watchのやつ */
+.target-titleWatch{
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+  padding-top: 5px;
+}
+.target-titleWatch:hover{
+  text-decoration: underline;
+}
+/* iPhoneのやつ */
+.target-titleiPhone{
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+  padding-top: 15px;
+}
+.target-titleiPhone:hover{
+  text-decoration: underline;
+}
+/* Bandのやつ */
+.figureBand{
+  padding-top: 40px;
+}
+.target-titleBand{
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+  padding-top: 50px;
+}
+.target-titleBand:hover{
+  text-decoration: underline;
+}
+/* Pencilのやつ */
+.figurePencil{
+  padding-top: 35px;
+}
+.target-titlePencil{
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+  padding-top: 15px;
+}
+.target-titlePencil:hover{
+  text-decoration: underline;
+}
+/* Keyboardのやつ */
+.figureKeyboard{
+  padding-top: 75px;
+}
+.target-titleKeyboard{
+  font-size: 1.2rem;
+  margin: 1rem 0 1rem 0.25rem;
+  color: #999;
+  padding-top: 15px;
+}
+.target-titleKeyboard:hover{
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+/* メディアクエリ */
+@media screen and (max-width: 900px) {
+  .targets {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+ 
+@media screen and (max-width: 650px) {
+  html {
+    font-size: 14px;
+  }
+  .targets {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+
+
+
+
+
+
+

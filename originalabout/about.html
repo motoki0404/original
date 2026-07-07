@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <title>タイトル</title>
+  <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="style.css">
+
+
+<!--ジェイクエリ実装-->
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+
+</head>
+
+
+
+
+<!--ヘッダー-->  
+<header>
+  <div id="Home"><h7>Apple Review</h7></div>
+
+  <ul class="headerlist">
+    <li class="headercontent"><a href="../home.html">Home</a></li>
+    <li class="headercontent"><a href="../originaliphone/iphone.html">iPhone</a></li>
+    <li class="headercontent"><a href="../originalipad/ipad.html">iPad</a></li>
+    <li class="headercontent"><a href="../originalwatch/watch.html">Watch</a></li>
+    <li class="headercontent"><a href="../originalairpods/airpods.html">Airpods</a></li>
+    <li class="headercontent"><a href="../ogirinaruaccessories/accessories.html">Accessories</a></li>
+    <li class="headercontent"><a href="../originaltopic/topic.html">Topic</a></li>
+    <li class="headercontent">About</li>
+  </ul>
+
+</header>
+
+
+
+<!--フォントの読み込み-->
+<link href="https://fonts.googleapis.com/earlyaccess/nikukyu.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c" rel="stylesheet">
+
+
+
+<!--ここからが本文-->
+<div class="topcontent">
+  <h1>Apple Reviewについて</h1>
+</div>
+
+
+
+<!-- 概要 -->
+<div class="title1">
+  <h2 class="Text"><span class="Text-Span JS_ScrollAnimationItem">概要</span></h2>
+  <p class="title1p">この度はApple Reviewをご覧いただきありがとうございます。<br>Apple Review（以下:本サイト）はApple製品のご購入を検討されている方に向けApple製品のみをレビューしているサイトとなっております。<br>ご理解の程よろしくお願いします。</p>
+  
+  <div class="gaiyouphotomain">
+    <img class="gaiyouphoto" src="1090_pc_h.png">
+    <img class="gaiyouphoto" src="956_sm_h.png">
+    <img class="gaiyouphoto" src="898_ti_h.png">
+
+  </div>
+
+
+</div>
+
+
+
+<!-- ご利用 -->
+<div class="title1">
+  <h2 class="Text"><span class="Text-Span JS_ScrollAnimationItem">ご利用</span></h2>
+  <p class="title1p">本サイトを閲覧するにあたってはフルHD、ズーム倍率100%を推奨しております。
+  </p>
+  
+  <div class="goriyouphotomain">
+    <img class="goriyouphoto" src="958_sm_h.png">
+    <img class="goriyouphoto" src="1044_ge_h.png">
+
+  </div>
+
+
+</div>
+
+
+
+
+
+
+
+<!--フッター-->
+<footer>
+  <ul class="footerlist">
+    <li class="footercontent"><a href="../home.html">Home</a></li>
+    <li class="footercontent"><a href="../originaltopic/topic.html">Topic</a></li>
+    <li class="footercontent">About</li>
+  </ul>
+  <p class="Copyright">Copyright @Motoki </p>
+</footer>
+
+
+<!--下線部アニメーション-->
+<script>
+  $(window).on('scroll',function(){
+
+$(".JS_ScrollAnimationItem").each(function(){
+  var position = $(this).offset().top;
+  var scroll = $(window).scrollTop();
+  var windowHeight = $(window).height();
+  if (scroll > position - windowHeight){
+    $(this).addClass('isActive');
+  }
+});
+
+});
+
+</script>
+
+
+
+</body>
+
+</html>

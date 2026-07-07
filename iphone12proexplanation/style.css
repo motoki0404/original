@@ -1,0 +1,215 @@
+html,body{
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  background: #fff url() 0 0 no-repeat;
+  background-size: cover;
+  padding-top: 19px;
+}
+
+h1{
+  text-align: center;
+  color: #1d1d1f;
+  font-size: 60px;
+  margin-top: 200px;
+  margin-left: 100px;
+}
+
+h2{
+  font-size: 50px;
+  margin-bottom: 50px;
+  margin-left: 80px;
+  color: #1d1d1f;
+}
+
+h3{
+  font-size: 30px;
+  color: #1d1d1f;
+}
+
+h4{
+  font-size: 30px;
+  color: #1d1d1f;
+}
+
+h5{
+  font-size: 30px;
+  color: #1d1d1f;
+}
+
+
+
+/* フィルタリングのテキスト */
+h6{
+  font-size: 30px;
+}
+
+
+
+/* ヘッダー */
+h7{
+  font-size: 35px;
+  color: #f4f4f4;  
+}
+header{
+  width: 50rem;
+  margin: 0 auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #4e4e53;
+  padding-right: 5000px;
+  padding-left: 550px;
+  text-align: center;
+  padding-top: 8px;
+}
+.headerlist{
+  /* text-align: center;
+  padding: 10px;
+  margin: 0 auto; */
+  display: flex;
+  justify-content: center;  
+  padding-top: 15px;
+  padding-bottom: 5px;
+}
+.headercontent{
+  /* list-style: none;
+  display: inline-block;
+  margin: 0 20px; */
+  list-style-type: none;
+  background-color: #4e4e55;
+  color: #f4f4f4;
+  flex-grow: 0;
+  padding-left: 60px;
+  padding-right: 60px;
+  text-align: center;
+  font-family: Moon;
+}
+.headercontent + .headercontent{
+  border-left: 1px solid #000;
+}
+
+
+
+/* フッター */
+footer{
+  width: 100%;
+  height: 100px;
+  background-color: #ffffff;
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+  color: #1d1d1f;
+  background-color: #4e4e53;
+  padding-top: 20px;
+}
+.footerlist{
+  display: flex;
+  justify-content: center;  
+  color: #1d1d1f;
+}
+.footercontent{
+  list-style-type: none;
+  background-color: #4e4e53;
+  color: #f4f4f4;
+  flex-grow: 0;
+  text-align: center;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-family: Moon;
+}
+.footercontent + .footercontent{
+  border-left: 1px solid #1d1d1f;
+}
+.Copyright{
+  color: #f4f4f4;
+  margin: 20px;
+}
+
+/* 下線部アニメーション */
+.Text-Span {
+  position: relative;
+  z-index: 1;
+}
+.Text-Span:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0%;
+  height: 4px;
+  background: #4e4e55;
+  z-index: -1;
+  transition: all 1s;
+}
+.Text-Span.isActive:after {
+  width: 100%;
+}
+
+
+
+/* 商品のフィルタリング */
+* {
+  margin: 0 auto;
+  padding: 0;
+}
+body {
+  max-width: 20000px;
+}
+.prettifydiv {
+  font-size: 13px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+body {
+  margin: 50px auto;
+  color: var(--black);
+}
+
+
+
+/* メディアクエリ */
+@media screen and (max-width: 900px) {
+  .targets {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+ 
+@media screen and (max-width: 650px) {
+  html {
+    font-size: 14px;
+  }
+  .targets {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+
+
+
+
+
+
+

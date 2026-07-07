@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <title>タイトル</title>
+  <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="style.css">
+
+
+<!--ジェイクエリ実装-->
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+
+</head>
+
+
+
+
+<!--ヘッダー-->  
+<header>
+  <div id="Home"><h7>Apple Review</h7></div>
+
+  <ul class="headerlist">
+    <li class="headercontent">Home</li>
+    <li class="headercontent"><a href="./originaliphone/iphone.html">iPhone</a></li>
+    <li class="headercontent"><a href="./originalipad/ipad.html">iPad</a></li>
+    <li class="headercontent"><a href="./originalwatch/watch.html">Watch</a></li>
+    <li class="headercontent"><a href="./originalairpods/airpods.html">Airpods</a></li>
+    <li class="headercontent"><a href="./ogirinaruaccessories/accessories.html">Accessories</a></li>
+    <li class="headercontent"><a href="./originaltopic/topic.html">Topic</a></li>
+    <li class="headercontent"><a href="./originalabout/about.html">About</a></li>
+  </ul>
+
+</header>
+
+
+
+<!--フォントの読み込み-->
+<link href="https://fonts.googleapis.com/earlyaccess/nikukyu.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c" rel="stylesheet">
+
+
+
+<!--ここからが本文-->
+<div class="topcontent">
+  <h1>小さな相棒をこの手に。</h1>
+  <img src="hero_endframe__bpba1dsrklyu_small_2x-cutout.png" width="500" height="500">
+
+</div>
+
+
+
+<div class="title1">
+  <h2 class="Text"><span class="Text-Span JS_ScrollAnimationItem">New Contents</span></h2>
+</div>
+
+
+
+<!--新しい商品リスト-->
+<div class="contentlist1">
+  <div class="elsecontentpencil">
+    <img src="whitebackgorund.png" height="450" width="450">
+    <h3>カチッ、これで完了</h3>
+    
+  </div>
+
+  <div class="elsecontentwatch">
+    <img src="ML833_VW_34FR+watch-40-alum-spacegray-nc-nikese_VW_34FR_WF_CO.png" width="350" height="400">
+    <h4>小さな相棒をこの手に。</h4>
+    
+  </div>
+
+  <div class="elsecontentipad">
+    <img src="ipad-air-select-wifi-spacegray-202009.png" width="420" height="450">
+    <h5>すごく軽くて、すごくパワフル</h5>
+    
+  </div>
+
+</div>
+
+
+
+<!--商品リストタイトル-->
+<h2 class="Text"><span class="Text-Span JS_ScrollAnimationItem">All Contents</span></h2>
+
+
+
+<!--商品のフィルタリング-->
+<section class="gallery">
+  <div class="container">
+    <input type="radio" id="All" name="categories" value="All" checked>
+    <input type="radio" id="cat-a" name="categories" value="cat-a">
+    <input type="radio" id="cat-b" name="categories" value="cat-b">
+    <input type="radio" id="cat-c" name="categories" value="cat-c">
+    <input type="radio" id="cat-d" name="categories" value="cat-d">
+    <input type="radio" id="cat-e" name="categories" value="cat-e">
+    <ol class="filters">
+      <li><label for="All">All</label></li>
+      <li><label for="cat-a">iPhone</label></li>
+      <li><label for="cat-b">iPad</label></li>
+      <li><label for="cat-c">Watch</label></li>
+      <li><label for="cat-d">Airpods</label></li>
+      <li><label for="cat-e">Accessories</label></li>
+    </ol>
+    <ol class="targets">
+      <li class="target" data-category="cat-b">
+        <figure class="figureiPad"> <img src="ipad-air-select-wifi-spacegray-202009.png" alt="">
+          <h6 class="target-titleiPad">iPad air</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">iPad</a> </li>
+          </ol>
+          <figcaption>ノートパソコンよりも多くのことを、よりシンプルかつ魔法のような方法で。</figcaption>
+        </figure>
+      </li>
+      <li class="target" data-category="cat-d">
+        <figure class="figurerAirpods"> <img src="static_hero_airpodspro__cgozkyv8zgc2_large-cutout.png" alt="">
+          <h6 class="target-titleAirpods">Airpods Pro</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">Airpods</a> </li>
+          </ol>
+          <figcaption>装着感をカスタマイズして、アクティブノイズキャンセリングのために抜群の密閉性を生み出せる。</figcaption>
+        </figure>
+      </li>
+      <li class="target" data-category="cat-c">
+        <figure class="figureWatch"><img src="ML833_VW_34FR+watch-40-alum-spacegray-nc-nikese_VW_34FR_WF_CO.png" alt="">
+          <h6 class="target-titleWatch">Watch SE</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">Watch</a> </li>
+          </ol>
+          <figcaption>いつも大切な人や情報とつながり、アクティブに活躍し、健康と安全を
+            守るためのパワフルな機能。</figcaption>
+        </figure>
+      </li>
+      <li class="target" data-category="cat-a">
+        <figure class="figureiPhone"><img src="iPhone_12_Pro_Graphite_01.png" alt="">
+          <h6 class="target-titleiPhone">iPhone 12 Pro</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">iPhone</a> </li>  
+          </ol>
+          <figcaption>圧倒的にパワフルなチップ。5Gの速さ。先進的なデュアルカメラシステム。</figcaption>
+        </figure>
+      </li>
+      <li class="target" data-category="cat-e">
+        <figure class="figureBand"><img src="ML833.png" width="110px" alt="">
+          <h2 class="target-titleBand">Watch Band</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">Band</a></li>
+          </ol>
+          <figcaption>Nikeスポーツバンドは、圧縮成形された通気穴で通気性を確保した、専用の高性能フルオロエラストマーで作られています。</figcaption>
+        </figure>
+      </li>
+      <li class="target" data-category="cat-e">
+        <figure class="figurePencil"><img src="MU8F2-cutout.png" width="22px">
+          <h6 class="target-titlePencil">Pencil</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">Pencil</a> </li>
+          </ol>
+          <figcaption>Apple Pencil（第2世代）はピクセルレベルの精密さを持ち、レイテンシーは業界トップレベルの低さ。</figcaption>
+        </figure>
+      </li>
+      <li class="target" data-category="cat-e">
+        <figure class="figureKeyboard"><img src="MXQT2J_AV4.png" width="400px">
+          <h6 class="target-titleKeyboard">Magic Keyboard</h6>
+          <ol class="target-categories">
+            <li> <a href="#">All</a> </li>
+            <li> <a href="#">Keyboard</a> </li>
+          </ol>
+          <figcaption>
+            驚くほど快適にタイピングできるキーボード、iPadOSでの作業方法を広げるトラックパッド、パススルー充電ができるUSB-Cポートを搭載。</figcaption>
+         </figure>
+      </li>
+    </ol>
+  </div>
+</section>
+
+
+
+<!--フッター-->
+<footer>
+  <ul class="footerlist">
+    <li class="footercontent">Home</li>
+    <li class="footercontent"><a href="./originaltopic/topic.html">Topic</a></li>
+    <li class="footercontent"><a href="./originalabout/about.html">About</a></li>
+  </ul>
+  <p class="Copyright">Copyright @Motoki </p>
+</footer>
+
+
+<!--下線部アニメーション-->
+<script>
+  $(window).on('scroll',function(){
+
+$(".JS_ScrollAnimationItem").each(function(){
+  var position = $(this).offset().top;
+  var scroll = $(window).scrollTop();
+  var windowHeight = $(window).height();
+  if (scroll > position - windowHeight){
+    $(this).addClass('isActive');
+  }
+});
+
+});
+
+</script>
+
+
+
+</body>
+
+</html>

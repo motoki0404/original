@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <title>タイトル</title>
+  <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="style.css">
+
+
+<!--ジェイクエリ実装-->
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+
+</head>
+
+
+
+
+<!--ヘッダー-->  
+<header>
+  <div id="Home"><h7>Apple Review</h7></div>
+
+  <ul class="headerlist">
+    <li class="headercontent"><a href="../home.html">Home</a></li>
+    <li class="headercontent"><a href="../originaliphone/iphone.html">iPhone</a></li>
+    <li class="headercontent"><a href="../originalipad/ipad.html">iPad</a></li>
+    <li class="headercontent"><a href="../originalwatch/watch.html">Watch</a></li>
+    <li class="headercontent"><a href="../originalairpods/airpods.html">Airpods</a></li>
+    <li class="headercontent"><a href="../ogirinaruaccessories/accessories.html">Accessories</a></li>
+    <li class="headercontent">Topic</li>
+    <li class="headercontent"><a href="../originalabout/about.html">About</a></li>
+  </ul>
+
+</header>
+
+
+
+<!--フォントの読み込み-->
+<link href="https://fonts.googleapis.com/earlyaccess/nikukyu.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c" rel="stylesheet">
+
+
+
+<!--ここからが本文-->
+<div class="topcontent">
+  <h1>Apple Topic</h1>
+</div>
+
+
+
+<!--フッター-->
+<footer>
+  <ul class="footerlist">
+    <li class="footercontent"><a href="../home.html">Home</a></li>
+    <li class="footercontent">Topic</li>
+    <li class="footercontent"><a href="../originalabout/about.html">About</a></li>
+  </ul>
+  <p class="Copyright">Copyright @Motoki </p>
+</footer>
+
+
+<!--下線部アニメーション-->
+<script>
+  $(window).on('scroll',function(){
+
+$(".JS_ScrollAnimationItem").each(function(){
+  var position = $(this).offset().top;
+  var scroll = $(window).scrollTop();
+  var windowHeight = $(window).height();
+  if (scroll > position - windowHeight){
+    $(this).addClass('isActive');
+  }
+});
+
+});
+
+</script>
+
+
+
+</body>
+
+</html>
